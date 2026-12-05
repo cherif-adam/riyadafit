@@ -1,3 +1,5 @@
+![RiyadaFit: AI fitness coaching app](banner.png)
+
 # RiyadaFit: AI fitness coaching app 🏋️
 
 > Mobile fitness platform with AI-generated training plans and an AI coach, built with Flutter and Supabase.
