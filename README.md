@@ -50,4 +50,4 @@ Work delivered through pull requests (branch per feature, reviewed and merged).
 
 ## 👤 Author
 
-**Adam Cherif**: Flutter developer ([GitHub](https://github.com/cherif-adam), [LinkedIn](https://www.linkedin.com/in/cherif-adem-a157702a1/))
+**Adam Cherif**: Flutter developer ([GitHub](https://github.com/cherif-adam), [LinkedIn](https://www.linkedin.com/in/adam-cherif-dev/))
