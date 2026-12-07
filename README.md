@@ -7,6 +7,14 @@
 
 > The source code is private. This page summarizes the app and my contributions.
 
+## 📸 Screenshots
+
+![Training screens: home dashboard, today's session, weekly plan and monthly calendar](docs/screenshots/screens-training.jpg)
+
+![AI screens: plan builder, AI program generator, AI coach chat and coach memo](docs/screenshots/screens-ai.jpg)
+
+![App screens: launch screen, profile settings and Pro subscription paywall](docs/screenshots/screens-app.jpg)
+
 ## 📱 The app
 
 - Personalized AI training plans (Supabase Edge Functions) and starter programs for new users
